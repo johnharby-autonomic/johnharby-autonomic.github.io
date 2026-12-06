@@ -17,7 +17,7 @@
       <a href="index.html">Home</a>
       <a href="about.html" class="active">About</a>
       <a href="capabilities.html">Capabilities</a>
-      <a href="assured.html">AssuredCode</a>
+          <div class="nav-dd"><button type="button" class="nav-dd-label" aria-haspopup="true">Assured <span class="caret">▾</span></button><div class="nav-dd-menu"><a href="assuredprocess.html">AssuredProcess</a><a href="assured.html">AssuredCode</a><a href="assuredcode-c.html">AssuredCode-C</a><a href="assured-test.html">AssuredTest</a></div></div>
       <a href="assuredcode-c.html">AssuredCode-C</a>
       <a href="assuredprocess.html">AssuredProcess</a>
       <a href="functor.html">Functor Models</a>
@@ -48,7 +48,7 @@
       <p>Most recently published is the concept of the Global Network Model. This architecture has an LLM offloading functionality to a number of SLMs and micro models as an alternative to scaling via transformers.</p>
       <p>Professional Background</p>
       <p>Harby, s career spans enterprise architecture, distributed systems, and applied AI across leading technology organizations:</p>
-      <ul><li>Smithsonian honorable e-speak platform</li><li>Intuit: Compiler and code generation systems for financial applications</li><li>Covid vaccine</li><li>Apple: Apple Pay initial rollout and Apple e-commerce</li><li>SAIC: Architect for a large defense intelligence contractor</li><li>BEA Systems: WebLogic Enterprise engineering</li><li>Oracle: Project Manufacturing, Image AI UI generation</li><li>IBM Global Services: Service-oriented architecture and enterprise integration</li></ul>
+      <ul><li>Sr. Architect for HP e-speak*</li><li>Intuit: Compiler and code generation systems for financial applications</li><li>Covid vaccine</li><li>Apple: Apple Pay initial rollout and Apple e-commerce</li><li>SAIC: Architect for a large defense intelligence contractor</li><li>BEA Systems: WebLogic Enterprise engineering</li><li>Oracle: Project Manufacturing, Image AI UI generation</li><li>IBM Global Services: Service-oriented architecture and enterprise integration</li></ul>
       <p>These experiences inform his current work in self-evolving AI systems and morphic model architectures.</p>
       <p>Standards &amp; Industry Contributions</p>
       <p>Harby has contributed to multiple standards bodies and industry specifications, where designs are reviewed through multi-organization consensus:</p>
@@ -75,6 +75,9 @@
       <p>LinkedIn</p>
       <p>ORCID</p>
       <p>Zenodo</p>
+      <p>
+          * HP e-speak (2000) is part of the Smithsonian's permanent collection: it received an honorable mention in the Computer World Smithsonian Awards, Business & Related Services category, and its case study is held at the National Museum of American History (NMAH.AC.0425_ref4679).
+      </p>
     </div>
   </div>
 </section>
@@ -117,5 +120,6 @@
   </div>
 </footer>
 
+  <script>/*navactive*/(function(){var p=(location.pathname.split("/").pop()||"index.html");document.querySelectorAll(".nav-links a,.nav-dd-menu a").forEach(function(a){if(a.getAttribute("href")===p){a.classList.add("active");var d=a.closest(".nav-dd");if(d){var l=d.querySelector(".nav-dd-label");if(l)l.classList.add("active");}}});})();</script>
 </body>
 </html>

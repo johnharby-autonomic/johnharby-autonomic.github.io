@@ -17,7 +17,7 @@
       <a href="index.html">Home</a>
       <a href="about.html">About</a>
       <a href="capabilities.html">Capabilities</a>
-      <a href="assured.html">AssuredCode</a>
+          <div class="nav-dd"><button type="button" class="nav-dd-label" aria-haspopup="true">Assured <span class="caret">▾</span></button><div class="nav-dd-menu"><a href="assuredprocess.html">AssuredProcess</a><a href="assured.html">AssuredCode</a><a href="assuredcode-c.html">AssuredCode-C</a><a href="assured-test.html">AssuredTest</a></div></div>
       <a href="functor.html">Functor Models</a>
       <a href="lop.html">LOP</a>
       <a href="customers.html">Customers</a>
@@ -116,5 +116,6 @@
   </div>
 </footer>
 
+  <script>/*navactive*/(function(){var p=(location.pathname.split("/").pop()||"index.html");document.querySelectorAll(".nav-links a,.nav-dd-menu a").forEach(function(a){if(a.getAttribute("href")===p){a.classList.add("active");var d=a.closest(".nav-dd");if(d){var l=d.querySelector(".nav-dd-label");if(l)l.classList.add("active");}}});})();</script>
 </body>
 </html>
