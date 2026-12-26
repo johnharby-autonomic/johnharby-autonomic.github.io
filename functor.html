@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Functor Models | Autonomic AI, LLC</title>
-<meta name="description" content="Functor Model Architecture - Auditable, transparent, governable and energy saving machine learning models.">
+<meta name="description" content="Functor Model Architecture: composable learning, versioned changes, audit logging, historical replay, and governed AI for enterprise systems.">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="functor-page">
 
 <header class="site-header">
   <div class="wrap nav">
@@ -25,41 +25,100 @@
   </div>
 </header>
 
-<section class="hero">
+<main id="main-content">
+<section class="hero" aria-labelledby="functor-title">
   <div class="wrap">
-    <h1>Energy-Efficient, One-Shot Capable ML Architecture for Enterprise Systems</h1>
-    <p class="lead">The Functor Model Architecture (FcMA), is an enterprise machine learning framework based on composable functional transformations rather than opaque probabilistic-only pipelines. Essentially, the model &quot;learns&quot; by functional modifications rather than parametric.</p>
-  </div>
-</section>
-
-<section class="content">
-  <div class="wrap">
-    <div class="prose">
-      <p>BioGuard</p>
-      <p>Deterministic AI Paths</p>
-      <p>Adaptive Probabilistic Routing</p>
-      <p>Allows uncertainty only where required.</p>
-      <p>Streaming Event Processing</p>
-      <p>Designed for real-time systems and event-driven architectures.</p>
-      <p>Dynamic Runtime Reactions</p>
-      <p>Supports adaptive response generation and orchestration.</p>
-      <p>Historical Simulations</p>
-      <p>Models prior to any change can be reified</p>
-      <p>Audit-ability &amp; Replay</p>
-      <p>Enables reconstruction and analysis of decision paths.</p>
-      <p>LLM Offloading</p>
-      <p>Benchmark</p>
-      <p>View Research</p>
+    <p class="eyebrow">Functor Model Architecture</p>
+    <h1 id="functor-title">Models that evolve.<br>Changes you can trace.</h1>
+    <p class="lead">Composable machine learning with explicit model changes, version history, and governed execution.</p>
+    <p class="functor-intro">The Functor Model Architecture (FcMA) represents learning through functional modifications rather than only through parameter updates. Its compositional structure makes individual changes identifiable, so model evolution can be reviewed alongside the software and processes that govern it.</p>
+    <div class="btn-row">
+      <a class="btn" href="#logging">See how the logging works</a>
+      <a class="btn ghost" href="mailto:jharby@functormodel.ai">Discuss an application</a>
     </div>
   </div>
 </section>
+
+<section class="block" aria-labelledby="architecture-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Learning as a managed change</p>
+      <h2 id="architecture-title">Adaptation without losing the history</h2>
+      <p>Functor Models organize behavior into composable functional components. Learning can modify those components incrementally, including one observation at a time where the model and task support it. The architecture supports deterministic execution paths alongside probabilistic components where uncertainty is needed.</p>
+      <p>The governance opportunity is concrete: record which component changed, preserve its version, and connect that change to its purpose, review, and validation evidence. Instead of treating a model update as an unexplained replacement, the system can retain a reviewable history of its evolution.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="logging" aria-labelledby="logging-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Auditability in practice</p>
+      <h2 id="logging-title">From authorized intent to runtime evidence</h2>
+      <p>An inference log records what happened during execution. A model-change log adds another layer: why the model changed, who reviewed it, which component versions resulted, and how those versions relate to the deployed state.</p>
+    </div>
+    <div class="functor-audit-layout">
+      <figure class="figure functor-audit-figure">
+        <a href="images/functor-audit.png" target="_blank" rel="noopener" aria-label="Open the compliance flow diagram at full size in a new tab">
+          <img src="images/functor-audit.png" width="600" height="800"
+            alt="Illustrative compliance flow: Jira authorization, Git peer review, component version and event log, then a runtime cluster-state hash. The four stages are explained alongside the diagram."
+            loading="lazy">
+        </a>
+        <figcaption>Illustrative audit trail linking a change request to reviewed code, component versions, and runtime state. <a href="images/functor-audit.png" target="_blank" rel="noopener">View full size (new tab)</a>.</figcaption>
+      </figure>
+      <div class="functor-audit-copy">
+        <h3>Reading the diagram</h3>
+        <ol class="functor-audit-steps">
+          <li><h4>Intent &amp; authorization</h4><p>The Jira issue establishes the reason for the change. Requirements, risk level, and approval sign-offs provide the context against which the implementation can be reviewed.</p></li>
+          <li><h4>Peer review &amp; code provenance</h4><p>The Git commit and pull request identify the implementation and its review. The sample review note records an AST-diff check and a parameter-drift threshold, tying the approval to specific checks rather than an unqualified sign-off.</p></li>
+          <li><h4>Component versions &amp; event logging</h4><p>The event ID identifies the change record. Its version tuple lists the component versions that belong together; linked artifacts connect that record back to the Git commit, Jira issue, and test evidence. This is the bridge between a model's technical state and the process that authorized it.</p></li>
+          <li><h4>Runtime state verification</h4><p>The cluster-state hash provides a fingerprint for comparing runtime state with the recorded state. Its value as evidence depends on what is included in the hash and how the record is authenticated and protected.</p></li>
+        </ol>
+      </div>
+    </div>
+    <div class="functor-audit-summary">
+      <h3>What the connected record makes possible</h3>
+      <p>A reviewer can follow the chain from the running state to the component versions, then to the reviewed implementation and original authorization. This supports change investigation, release review, and preparation of audit evidence without having to reconstruct the connections from isolated systems after the fact.</p>
+      <p class="functor-evidence-note">The identifiers, review checks, coverage statement, and ledger annotation in the image are illustrative, not independent attestations. Logging supports compliance work; it does not by itself establish regulatory compliance, model correctness, or complete test coverage. A hash alone does not prove authorization or correctness. Evidence depends on the implemented integrations, access controls, retention, and validation process.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="applications-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Architectural capabilities</p>
+      <h2 id="applications-title">Put the model history to work</h2>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <h3>Historical simulation &amp; replay</h3>
+        <p>Retained component versions provide a basis for reconstructing a prior model and investigating how behavior changed. Meaningful replay also requires the relevant inputs, configuration, dependencies, and any stochastic state to be preserved.</p>
+      </article>
+      <article class="card">
+        <h3>Streaming events &amp; runtime reactions</h3>
+        <p>Incremental learning and functional composition support event-driven architectures. Adaptive responses can be coordinated with explicit versioning and deployment controls rather than silently changing the running system.</p>
+      </article>
+      <article class="card">
+        <h3>LLM offloading &amp; efficient computation</h3>
+        <p>The LLM Offloading Pattern delegates suitable tasks to smaller, governed components. Energy efficiency is a research and evaluation focus; savings depend on the workload, model design, and deployment environment.</p>
+        <a class="more" href="lop.html">Explore LLM offloading &rarr;</a>
+      </article>
+    </div>
+    <div class="btn-row">
+      <a class="btn ghost" href="FunctorResnet_Bench.html">Explore the benchmark</a>
+      <a class="btn ghost" href="about.html">Research &amp; background</a>
+    </div>
+  </div>
+</section>
+</main>
 
 <footer class="site-footer">
   <div class="wrap">
     <div class="foot-grid">
       <div>
         <h4>Autonomic AI, LLC</h4>
-        <p>Microsoft and IBM Partner. Enterprise and research-focused software. No sale of personal information.</p>
+        <p>AWS, Microsoft and IBM Partner. Enterprise and research-focused software. No sale of personal information.</p>
         <p class="badge-line">Formally verified in Lean 4 &#10003; &nbsp; Published on Zenodo &#10003;</p>
         <p class="badge-line">UEI: YAYREBPA5DP8 &nbsp; CAGE: 202Z5 &nbsp; Registered in SAM.gov</p>
       </div>

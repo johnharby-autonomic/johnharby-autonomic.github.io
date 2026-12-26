@@ -145,3 +145,22 @@ section.block.alt{background:var(--bg-alt)}
 @media (max-width:380px){
   .capabilities-page .capability-facts > div{grid-template-columns:minmax(0,1fr);gap:4px}
 }
+
+/* Functor Models: explanatory audit figure and responsive reading layout. */
+.functor-page .functor-intro{max-width:760px}
+.functor-page #logging{scroll-margin-top:80px}
+.functor-page .functor-audit-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start;margin-top:32px}
+.functor-page .functor-audit-figure{margin:0}
+.functor-page .functor-audit-figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:var(--radius)}
+.functor-page .functor-audit-figure figcaption{text-align:left;margin-top:12px}
+.functor-page .functor-audit-steps{padding-left:24px;margin:20px 0 0;color:var(--gold-text)}
+.functor-page .functor-audit-steps li{padding-left:8px;margin-bottom:24px}
+.functor-page .functor-audit-steps h4{color:var(--ink);font-size:1.05rem;margin:0 0 8px}
+.functor-page .functor-audit-summary{margin-top:36px;max-width:880px}
+.functor-page .functor-evidence-note{font-size:.92rem;border-left:3px solid var(--accent);padding-left:18px}
+.functor-page a:focus-visible,.functor-page button:focus-visible{outline:2px solid var(--gold-text);outline-offset:4px}
+@media (max-width:760px){
+  .functor-page .functor-audit-layout{grid-template-columns:minmax(0,1fr);gap:28px}
+  .functor-page .cards{grid-template-columns:minmax(0,1fr)}
+  .functor-page .hero{padding:48px 0}
+}
