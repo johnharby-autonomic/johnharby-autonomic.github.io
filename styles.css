@@ -256,3 +256,23 @@ section.block.alt{background:var(--bg-alt)}
   .about-page .hero{padding:48px 0}
   .about-page section.block{padding:44px 0}
 }
+
+/* LOP: restrained architecture presentation; preserve the supplied diagram. */
+.lop-page .hero h1{font-size:clamp(2.4rem,5vw,3.8rem);letter-spacing:-.035em}
+.lop-page .lop-intro{max-width:800px}
+.lop-page #architecture{scroll-margin-top:64px}
+.lop-page .lop-diagram{margin:32px 0 40px}
+.lop-page .lop-diagram img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:var(--radius)}
+.lop-page .lop-diagram figcaption{text-align:left;max-width:900px}
+.lop-page .lop-reading{max-width:848px}
+.lop-page .lop-walkthrough{max-width:900px}
+.lop-page .lop-roles{margin:24px 0 0}
+.lop-page .lop-roles > div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:28px;padding:24px 0;border-top:1px solid var(--line)}
+.lop-page .lop-roles dt{font-weight:600;color:var(--ink)}
+.lop-page .lop-roles dd{margin:0;color:var(--ink-soft)}
+.lop-page a:focus-visible,.lop-page button:focus-visible{outline:2px solid var(--gold-text);outline-offset:4px}
+@media(max-width:760px){
+  .lop-page .hero{padding:48px 0}
+  .lop-page .lop-roles > div,.lop-page .cards{grid-template-columns:minmax(0,1fr)}
+  .lop-page .lop-roles > div{gap:8px}
+}

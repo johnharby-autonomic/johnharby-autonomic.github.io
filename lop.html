@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LOP | Autonomic AI, LLC</title>
-<meta name="description" content="The LLM Offloading Pattern can be energy efficient and offers governance and auditability">
+<title>LLM Offloading Pattern | Autonomic AI, LLC</title>
+<meta name="description" content="The LLM Offloading Pattern combines LLMs, specialist models, discovery agents, and curated data workflows. Explore the architecture and its governance considerations.">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="lop-page">
 
 <header class="site-header">
   <div class="wrap nav">
@@ -19,29 +19,81 @@
       <a href="capabilities.html">Capabilities</a>
           <div class="nav-dd"><button type="button" class="nav-dd-label" aria-haspopup="true">Assured <span class="caret">▾</span></button><div class="nav-dd-menu"><a href="assuredprocess.html">AssuredProcess</a><a href="assured.html">AssuredCode</a><a href="assuredcode-c.html">AssuredCode-C</a><a href="assured-test.html">AssuredTest</a></div></div>
       <a href="functor.html">Functor Models</a>
-      <a href="lop.html" class="active">LOP</a>
+      <a href="lop.html" class="active" aria-current="page">LOP</a>
       <a href="customers.html">Customers</a>
     </nav>
   </div>
 </header>
 
-<section class="hero">
+<main id="main-content">
+<section class="hero" aria-labelledby="lop-title">
   <div class="wrap">
-    <h1>LLM Offloading Pattern (LOP)</h1>
-    <p class="lead">Given the lower energy requirements and the one-shot learning capabilities of functor models the LLM Offloading Pattern is quite useful. It suggests an alternative to scaling for the LLM in certain cases. Here agents work with functor micro models to discover new data. The data processor handles curation: cleansing, dedups, canonicalization, learning preparation, etc. This product of Data Science can be essential in many cases such as fraud detection where unsupervised learning has more applicability.</p>
+    <p class="eyebrow">LLM Offloading Pattern / LOP</p>
+    <h1 id="lop-title">Keep the LLM.<br>Distribute the work.</h1>
+    <p class="lead">Compose language models, specialist models, and discovery workflows instead of asking one large model to do everything.</p>
+    <p class="lop-intro">The LLM Offloading Pattern assigns suitable tasks to smaller, purpose-specific components while retaining an LLM for language-oriented analysis and coordination. Functor micro models provide a way to represent and evolve focused capabilities within that broader architecture.</p>
+    <div class="btn-row"><a class="btn" href="#architecture">Explore the architecture</a><a class="btn ghost" href="mailto:jharby@functormodel.ai">Discuss an application</a></div>
   </div>
 </section>
 
-<section class="content">
+<section class="block" id="architecture" aria-labelledby="architecture-title">
   <div class="wrap">
-    <div class="prose">
-      <figure class="figure">
-        <img src="images/Dark_LLM_Offloading.png" alt="LOP - LLM Offloading Pattern" loading="lazy">
-        <figcaption>LOP - LLM Offloading Pattern</figcaption>
-      </figure>
+    <div class="section-head">
+      <p class="eyebrow">A composition pattern</p>
+      <h2 id="architecture-title">Different components. Defined responsibilities.</h2>
+      <p>The diagram brings together retrieval-augmented generation (RAG), agents, small language models (SLMs), a graph neural network (GNN) ensemble, and a discovery layer of micro models and agents. It illustrates a division of work, not a requirement to use every component in every deployment.</p>
+    </div>
+    <figure class="figure lop-diagram">
+      <a href="images/LLM%20Offloading.png" target="_blank" rel="noopener" aria-label="Open the LLM Offloading architecture diagram at full resolution in a new tab">
+        <img src="images/LLM%20Offloading.png" width="5796" height="4146" loading="lazy" alt="LLM Offloading architecture connecting an LLM with RAG, agents, SLMs and a GNN ensemble; a learning router and data processor connect to micro models and discovery agents. The lower panel illustrates an AWS-based data-processing stack.">
+      </a>
+      <figcaption>LLM Offloading Pattern: a coordinating model, specialist components, and a curated discovery workflow. <a href="images/LLM%20Offloading.png" target="_blank" rel="noopener">Open the full-resolution diagram (new tab)</a> to inspect the labels and connections.</figcaption>
+    </figure>
+    <div class="lop-walkthrough">
+      <h3>Reading the architecture</h3>
+      <dl class="lop-roles">
+        <div><dt>LLM &amp; supporting components</dt><dd>The upper layer connects the LLM with retrieval, agents, SLMs, and a GNN ensemble. This separates language-oriented work from retrieval and specialized computation, allowing different capabilities to be composed rather than folded into a single model.</dd></div>
+        <div><dt>Discovery agents &amp; micro models</dt><dd>The discovery layer pairs agents with focused micro models. Agents explore incoming information while the micro models represent task-specific capabilities. Where the chosen model supports incremental or one-shot learning, new observations can be incorporated without requiring a large-model update for every change.</dd></div>
+        <div><dt>Data processor</dt><dd>The processor provides the curation boundary: cleansing, deduplication, canonicalization, and preparation for learning. Discovery alone is not enough; observations need suitable representation and quality checks before they become inputs to model updates.</dd></div>
+        <div><dt>Learning router</dt><dd>The learning router connects the processing and learning layers with the specialist-model layer. A concrete implementation needs explicit rules for assigning observations and updates to appropriate components, including what requires review or must be rejected.</dd></div>
+      </dl>
     </div>
   </div>
 </section>
+
+<section class="block alt" aria-labelledby="data-title">
+  <div class="wrap lop-reading">
+    <p class="eyebrow">The data foundation</p>
+    <h2 id="data-title">Offloading depends on curated data.</h2>
+    <p>The lower panel expands the data processor into an illustrative stack: transactions, events, logs, and documents flow through Amazon Kinesis, AWS Glue, AWS Lake Formation, S3, and Amazon SageMaker. The diagram also notes alternative storage and optional graph technologies.</p>
+    <p>These are example infrastructure choices, not mandatory dependencies or a claim that every integration is packaged and deployed. The architectural responsibility remains the same: preserve provenance, prepare usable data, and control what enters the learning workflow.</p>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="evaluation-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Evaluate the division of work</p>
+      <h2 id="evaluation-title">Delegate deliberately. Measure the result.</h2>
+      <p>LOP is an architectural approach, not an automatic efficiency guarantee. Its value depends on finding tasks that specialist components can handle reliably without adding disproportionate coordination cost.</p>
+    </div>
+    <div class="cards">
+      <article class="card"><h3>Task suitability</h3><p>Identify repeatable, bounded work that can move out of the large-model path. Define accepted inputs, expected outputs, and when escalation to the LLM or a human is required.</p></article>
+      <article class="card"><h3>Governed adaptation</h3><p>Keep component versions, update history, validation evidence, and approval rules explicit. Smaller models are not automatically auditable; the surrounding implementation must preserve those records.</p></article>
+      <article class="card"><h3>End-to-end efficiency</h3><p>Measure task quality, latency, energy, and infrastructure cost across the complete workflow, including routing, data preparation, and model updates—not just the offloaded operation.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" aria-labelledby="next-title">
+  <div class="wrap lop-reading">
+    <p class="eyebrow">Connect the architecture</p>
+    <h2 id="next-title">Start with one bounded workflow.</h2>
+    <p>Choose a task, establish a baseline, and evaluate whether a specialist component can take it on while preserving quality and control. Functor Models provide the model-evolution context; AssuredCode and AssuredProcess address workflows where the delegated task is controlled software generation.</p>
+    <div class="btn-row"><a class="btn" href="mailto:jharby@functormodel.ai">Discuss LLM offloading</a><a class="btn ghost" href="functor.html">Explore Functor Models</a><a class="btn ghost" href="assuredprocess.html">Explore AssuredProcess</a></div>
+  </div>
+</section>
+</main>
 
 <footer class="site-footer">
   <div class="wrap">
