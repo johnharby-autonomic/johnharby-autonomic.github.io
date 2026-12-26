@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Autonomic AI, LLC | AI sustainable accurate mathematical</title>
-<meta name="description" content="Accurate, auditable and sustainable AI for a better tomorrow. We don't just auto-generate, we auto-evolve as well and in a fully governed approach. An innovative approach to AI and machine learning.">
+<title>AssuredCode &amp; AssuredCode-C | Autonomic AI, LLC</title>
+<meta name="description" content="AssuredCode and AssuredCode-C: deterministic, specification-driven software generation for enterprise, embedded, and governed runtime workflows. Explore the products and request a pilot.">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="home-page">
 
 <header class="site-header">
   <div class="wrap nav">
@@ -26,57 +26,127 @@
   </div>
 </header>
 
-<section class="hero">
+<main id="main-content">
+<section class="hero home-hero" aria-labelledby="home-title">
   <div class="wrap">
-    <p class="eyebrow">Autonomic AI, LLC</p>
-    <h1>Autonomic AI</h1>
-    <p class="lead">Accurate, auditable and sustainable AI for a better tomorrow. We don't just auto-generate, we auto-evolve as well, in a fully governed approach.</p>
+    <p class="eyebrow">Autonomic AI / AssuredCode &amp; AssuredCode-C</p>
+    <h1 id="home-title">Generate software.<br><span>Keep control.</span></h1>
+    <p class="lead">Deterministic code generation for systems where reproducibility, provenance, and operational control matter.</p>
+    <p class="home-intro"><strong>AssuredCode</strong> turns approved specifications into traceable software artifacts. <strong>AssuredCode-C</strong> brings deterministic generation to embedded, low-level, and automated runtime workflows. Not just code to review: a controlled path from specification to deployment.</p>
     <div class="btn-row">
-      <a class="btn" href="capabilities.html">Explore Capabilities</a>
-      <a class="btn ghost" href="FunctorResnet_Bench.html">See benchmark</a>
+      <a class="btn" href="assured.html">Explore AssuredCode</a>
+      <a class="btn ghost" href="assuredcode-c.html">Explore AssuredCode-C</a>
+    </div>
+    <ul class="home-principles" aria-label="Product principles">
+      <li>Specification-driven</li><li>Reproducible generation</li><li>Traceable artifacts</li><li>Governed deployment</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="products-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Two products. One assurance discipline.</p>
+      <h2 id="products-title">Software generation is only the beginning.</h2>
+      <p>The real requirement is knowing what was generated, why it can be trusted within its defined scope, and when it is permitted to run.</p>
+    </div>
+    <div class="home-product-grid">
+      <article class="card home-product" aria-labelledby="assuredcode-title">
+        <p class="eyebrow">Specification to software</p>
+        <h3 id="assuredcode-title">AssuredCode</h3>
+        <p class="home-product-lead">Make software generation a repeatable engineering process.</p>
+        <p>Generate from approved specifications and formal grammars, with validation and governance built into the workflow. Designed for enterprise development, integration, and controlled modernization.</p>
+        <ul>
+          <li>Reproducible artifacts from the same approved specification and controlled generation environment.</li>
+          <li>Traceability across specifications, generation history, validation results, and deployment records.</li>
+          <li>Qualification before generation, followed by generation and deployment checks.</li>
+        </ul>
+        <a class="more" href="assured.html">See the AssuredCode process &rarr;</a>
+      </article>
+      <article class="card home-product" aria-labelledby="assuredcodec-title">
+        <p class="eyebrow">Embedded &amp; runtime generation</p>
+        <h3 id="assuredcodec-title">AssuredCode-C</h3>
+        <p class="home-product-lead">Bring controlled generation into the operational pipeline.</p>
+        <p>Address embedded, RTOS, and low-level generation requirements, including architectures that extend runtime behavior when an existing implementation does not meet a bounded specification.</p>
+        <ul>
+          <li>Programmatic generation from controlled specifications rather than unconstrained prompts.</li>
+          <li>A direct provenance path from specification to generated artifact.</li>
+          <li>Autonomous-system designs with verification, shadow testing, approval, and rollback under controller authority.</li>
+        </ul>
+        <a class="more" href="assuredcode-c.html">Explore AssuredCode-C &rarr;</a>
+        <a class="more" href="autonomous-systems.html">See autonomous-system architectures &rarr;</a>
+      </article>
     </div>
   </div>
 </section>
 
-<section class="block">
+<section class="block alt" aria-labelledby="assurance-title">
   <div class="wrap">
     <div class="section-head">
-      <h2>Functor Models</h2>
-      <p>A governed, compositional AI foundation where components are versioned, audited, and reversible, machine-checked in Lean 4, with published research on determinism and energy reduction.</p>
-      <p>Works alongside modern AI rather than replacing it, with a defined migration path.</p>
+      <p class="eyebrow">Assurance is a process, not a label</p>
+      <h2 id="assurance-title">Constrain first. Generate next. Gate deployment.</h2>
+      <p>Rather than relying only on inspection after generation, the AssuredCode approach establishes the permitted generation space first and checks artifacts before operational use.</p>
     </div>
+    <ol class="home-workflow">
+      <li><span class="eyebrow" aria-hidden="true">01 / Define</span><h3>Approve the specification</h3><p>Define requirements, permitted structures, and the scope of the generation process.</p></li>
+      <li><span class="eyebrow" aria-hidden="true">02 / Generate</span><h3>Produce a traceable artifact</h3><p>Generate deterministically and retain the specification, provenance, and validation evidence.</p></li>
+      <li><span class="eyebrow" aria-hidden="true">03 / Control</span><h3>Require the evidence to pass</h3><p>Use deployment gates to prevent promotion when required checks or proof obligations remain unresolved.</p></li>
+    </ol>
     <div class="btn-row">
-      <a class="btn ghost" href="functor.html">Functor Models</a>
-      <a class="btn ghost" href="functor-model-audit-and-governance.html">Audit &amp; Governance</a>
+      <a class="btn ghost" href="console_demo.html">Try the deployment console demo</a>
     </div>
+    <p class="home-demo-note">The console illustrates success and injected-fault paths. Assurance remains scoped to the approved specifications, checks, and operating environment; it is not a blanket guarantee for arbitrary software.</p>
   </div>
 </section>
 
-<section class="block alt">
+<section class="block" aria-labelledby="generation-title">
+  <div class="wrap home-demo-layout">
+    <div>
+      <p class="eyebrow">Inside AssuredCode-C</p>
+      <h2 id="generation-title">The specification.<br>The output.<br>The evidence.</h2>
+      <p>The generator example places a bounded C11 interrupt-module specification alongside generated source, validation, and verification information. The generation process is inspectable, not just the final code.</p>
+      <div class="btn-row"><a class="btn" href="assuredcode-c.html">See the generator example</a></div>
+    </div>
+    <figure class="figure home-demo-figure">
+      <a href="images/ACC-demo.png" target="_blank" rel="noopener" aria-label="Open the AssuredCode-C generator screenshot at full size in a new tab">
+        <img src="images/ACC-demo.png" width="915" height="610" loading="lazy" alt="AssuredCode-C generator example showing an approved C11 interrupt-module specification beside generated C source and validation panels.">
+      </a>
+      <figcaption>AssuredCode-C generator example. Select the image to view full size in a new tab.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="block alt" aria-labelledby="foundation-title">
   <div class="wrap">
     <div class="section-head">
-      <h2>Products</h2>
+      <p class="eyebrow">The broader architecture</p>
+      <h2 id="foundation-title">Built on governed model evolution.</h2>
+      <p>Functor Model Architecture provides the compositional foundation: explicit functional changes, component versions, and a reviewable model history. The aim is not only to generate software, but to make its evolution accountable.</p>
+    </div>
+    <div class="btn-row">
+      <a class="btn ghost" href="functor.html">Explore Functor Models</a>
+      <a class="btn ghost" href="functor.html#logging">See the audit trail</a>
     </div>
     <div class="cards">
-      <div class="card">
-        <h3>AssuredCode / AssuredCode-C</h3>
-        <p>Deterministic, auditable code generation for mission critical and regulated environments. Reproducible by construction: all outputs traceable, every change versioned and reversible, behavior formally verified.</p>
-        <p>Built for environments where "the model can't explain itself" is not an acceptable answer. No external code is used in training of models or fetching of external code to assemble the response.</p>
-        <a class="more" href="assured.html">Learn more &rarr;</a>
-      </div>
-      <div class="card">
-        <h3>LOP - LLM Offloading Pattern</h3>
-        <p>A composition pattern that offloads work from large language models onto governed, deterministic small and micro-models: deterministic where it counts, probabilistic where it helps. One LLM can run many LOPs.</p>
-        <a class="more" href="lop.html">Learn more &rarr;</a>
-      </div>
-      <div class="card">
-        <h3>AssuredProcess</h3>
-        <p>Governed, verifiable process automation built on the same deterministic foundation, with full traceability and reversible change.</p>
-        <a class="more" href="assuredprocess.html">Learn more &rarr;</a>
-      </div>
+      <article class="card"><h3>AssuredTest</h3><p>Deductive analysis, evidence reuse, and targeted test generation for software verification workflows.</p><a class="more" href="assured-test.html">Explore AssuredTest &rarr;</a></article>
+      <article class="card"><h3>AssuredProcess</h3><p>Governed process automation with traceable, versioned, and reversible change.</p><a class="more" href="assuredprocess.html">Explore AssuredProcess &rarr;</a></article>
+      <article class="card"><h3>LLM Offloading Pattern</h3><p>Delegate suitable tasks to smaller, governed components while retaining LLMs where they add value.</p><a class="more" href="lop.html">Explore LLM offloading &rarr;</a></article>
     </div>
   </div>
 </section>
+
+<section class="block home-contact" aria-labelledby="pilot-title">
+  <div class="wrap">
+    <p class="eyebrow">Explore a pilot</p>
+    <h2 id="pilot-title">Bring a requirement that demands control.</h2>
+    <p>Discuss your target platform, generation requirements, and assurance needs with Autonomic AI.</p>
+    <div class="btn-row">
+      <a class="btn" href="mailto:jharby@functormodel.ai">Discuss an AssuredCode pilot</a>
+      <a class="btn ghost" href="capabilities.html">View company capabilities</a>
+    </div>
+  </div>
+</section>
+</main>
 
 <footer class="site-footer">
   <div class="wrap">

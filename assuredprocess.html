@@ -1,100 +1,139 @@
-<p>&nbsp;</p>
-<p>AssuredProcess | Autonomic AI, LLC</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AssuredProcess | Governed Software Generation | Autonomic AI, LLC</title>
+<meta name="description" content="AssuredProcess connects template qualification, deterministic generation, verification, and controlled deployment in an auditable lifecycle for AssuredCode and AssuredCode-C.">
 <link rel="stylesheet" href="styles.css">
+</head>
+<body class="process-page">
 <header class="site-header">
-<div class="wrap nav"><a class="brand" href="index.html">Autonomic AI</a> <button class="nav-toggle">☰</button><nav id="nav" class="nav-links"><a href="index.html">Home</a> <a href="about.html">About</a> <a href="capabilities.html">Capabilities</a>
-          <div class="nav-dd"><button type="button" class="nav-dd-label" aria-haspopup="true">Assured <span class="caret">▾</span></button><div class="nav-dd-menu"><a href="assuredprocess.html">AssuredProcess</a><a href="assured.html">AssuredCode</a><a href="assuredcode-c.html">AssuredCode-C</a><a href="assured-test.html">AssuredTest</a></div></div> <a href="functor.html">Functor Models</a> <a href="lop.html">LOP</a> <a href="customers.html">Customers</a></nav></div>
+  <div class="wrap nav">
+    <a class="brand" href="index.html">Autonomic AI</a>
+    <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">&#9776;</button>
+    <nav class="nav-links" id="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="capabilities.html">Capabilities</a>
+          <div class="nav-dd"><button type="button" class="nav-dd-label active" aria-haspopup="true">Assured <span class="caret">▾</span></button><div class="nav-dd-menu"><a href="assuredprocess.html" class="active" aria-current="page">AssuredProcess</a><a href="assured.html">AssuredCode</a><a href="assuredcode-c.html">AssuredCode-C</a><a href="assured-test.html">AssuredTest</a></div></div>
+      <a href="functor.html">Functor Models</a>
+      <a href="lop.html">LOP</a>
+      <a href="customers.html">Customers</a>
+    </nav>
+  </div>
 </header>
-<section class="hero">
-<div class="wrap">
-<h1>Assured Process (tm)</h1>
-</div>
+
+<main id="main-content">
+<section class="hero process-hero" aria-labelledby="process-title">
+  <div class="wrap">
+    <p class="eyebrow">AssuredProcess</p>
+    <h1 id="process-title">Govern the process.<br>Not just the output.</h1>
+    <p class="lead">A controlled lifecycle for qualifying what can be generated, verifying what is generated, and deciding what may run.</p>
+    <p class="process-intro">AssuredProcess connects the engineering and governance around AssuredCode and AssuredCode-C. It moves assurance ahead of operational generation by qualifying bounded specification templates, then adds generation-time checks and deployment gates before an artifact becomes operational.</p>
+    <div class="btn-row">
+      <a class="btn" href="#assurance-lifecycle">Explore the lifecycle</a>
+      <a class="btn ghost" href="mailto:jharby@functormodel.ai">Discuss a pilot</a>
+    </div>
+  </div>
 </section>
-<section class="content">
-<div class="wrap">
-<div class="prose">
-<h2>Safe deterministic software generation, governance, and assurance.</h2>
-<p>AssuredCode</p>
-<p>AssuredCode-C</p>
-<p>AssuredCode is a deterministic software generation platform that transforms formal specifications into production-ready software artifacts with full traceability, auditability, and governance. AssuredCode extends deterministic code generation beyond conventional build-time static generation by treating qualified implementation families as an executable generation space. AssuredCode-C applies this approach to constrained low-level C environments and can support both build-time generation and governed programmatic generation in operational systems.</p>
-<h2>Safety</h2>
-<p>Three different timescales of assurance:</p>
-<p>Design time:&nbsp;</p>
-<p>Template qualification, combinatorial testing, simulation, formal proofs.</p>
-<p>&nbsp;Generation time:</p>
-<p>Normalization, binding, generation, compilation, structural/semantic verification, focused tests.</p>
-<p>Deployment time:</p>
-<p>Shadow execution, policy/HITL approval, blue-green activation, monitoring and rollback.</p>
-<p>&nbsp;</p>
-<figure class="figure"><img src="images/assuredprocess-1.avif" alt="Figure 1 - Template Certification" width="590" height="296" />
-<figcaption>Figure 1 - Template Certification</figcaption>
-</figure>
-<p>Figure 1 shows the offline process for creating specification templates. Subject matter experts (SMEs) analyze the need for dynamic support witn in the specifications for the device/vehicle itself. Analysis of QA also determines which outcomes of specs formed from this template can be deduced from the outcome of others. If mathematical eliminations are found, this reduces the overall effort.</p>
-<p>After forming a spec template candidate the process enters a simulation phase which will run many simulations on the spec template using a calculated set of values to certify. When QA certifies the spec template it can be stored in the template repository. What we are seeking and frequently can find is the capability of claiming observations during realtime have already been tested offline.</p>
-<p>The template repository as shown here represents the global collection of spec templates. For mission purposes a subset will be chosen and reviewed for that mission, for example robotic factory support would not require the spec templates certified for autonomous fire fighting. On completion of the mission the spec templates are reviewed prior to selection to assure that they are still sufficient. Human in control (HITC) and in the loop (HITL) at the template repository level is essential.</p>
-<p>Simulation seems like a very large exhaustive run of cases. However many can be mathematically or scientifically eliminated. Case in point, an airplane with autopilot where we wish capability to change altitude, direction and velocity</p>
-<p>Unlike probabilistic code assistants that may generate different outputs from identical inputs, AssuredCode is designed to produce the same result every time from the same approved specification. Every generation is reproducible, auditable, and suitable for environments where consistency and accountability matter.</p>
-<p>AssuredCode moves much of software assurance ahead of operational generation by constraining and qualifying the space from which software can be produced, then adds generation-time and deployment-time verification before the artifact becomes operational. Figure 2 shows the AssuredCode deployment pipeline and Figure 3 shows the overall Assured Process:</p>
-<figure class="figure"><img src="images/assuredprocess-0.avif" alt="Figure 2 - Deployment Pipeline" width="590" height="154" />
-<figcaption>Figure 2 - Deployment Pipeline</figcaption>
-</figure>
-<p>Figure 3 - The Overall Assured Process</p>
-<h2>Spec Template Repair</h2>
-<p>Figure 4 below shows the spec template cycle. A specification is prepared, simulation values are also specified and the simulations are run. Should a template fail it is placed on a queue for human or AI review depending on the customer preference. If it is decided to attempt repair this is done then the template is again submitted. On success it is stored in the template repository. If an error cannot be fixed the template is sent to a rejection queue.</p>
-<p>Figure 4 - Specification Template Repair</p>
-<h2>Benchmarking</h2>
-<p>Benchmarks were performed on IBM Cloud bare metal so energy usage could be determined using RAPL. The test suite included code generation for multiple languages such as Python, C and Java - Across five runs, the AssuredCode Validation Harness completed 879 passing tests with one expected skip in a mean measured time of 34.079 seconds. Mean package energy was 6.552 kJ, with estimated incremental package energy of 1.927 kJ above idle, equivalent to approximately 2.19 J per passing test. Total-energy variation across runs was 0.71%. Code was not only generated but compiled and tested. Energy savings versus LLM code generation are significant. AssuredCode can operate well in the offloading LLM scenario where the LLM plays the role of an analyst conversing with the engineer then submitting specs to AssuredCode. See Figures 1 and 2 below.</p>
-<h2>Key Capabilities</h2>
-<ul>
-<li>Deterministic Generation</li>
-<li>Specification-Driven Development</li>
-<li>Software is generated from formal grammars and specifications rather than free-form prompts. New languages and formats can be added through grammar definitions without retraining foundation models.</li>
-<li>Governance and Auditability</li>
-<li>Every generation is accompanied by traceable artifacts including specifications, generation history, validation results, deployment receipts, and audit records.</li>
-<li>Customer-Controlled Deployment</li>
-<li>AssuredCode can operate entirely within customer-controlled environments. No generated source code must leave the customer boundary unless explicitly configured to do so.</li>
-<li>Enterprise Validation</li>
-<li>Integrated validation workflows support syntax checking, specification verification, dependency governance, and deployment approval processes. Fault injection causes proof obligations to remain undischarged. The deployment gate therefore refuses promotion, leaving the active partition unchanged.</li>
-</ul>
-<h2>Architecture</h2>
-<p>AssuredCode combines formal specifications, grammar-driven generation, deterministic transformation engines, and governed deployment workflows to provide a controlled alternative to traditional AI code generation.</p>
-<p>Organizations can integrate vendor-managed knowledge sources, customer-managed repositories, or internal RAG systems to provide contextual awareness while maintaining control over data access and governance policies.</p>
-<p>Ideal Use Cases</p>
-<ul>
-<li>Regulated software development</li>
-<li>Autonomous Military Systems</li>
-<li>Financial services</li>
-<li>Healthcare systems</li>
-<li>Government and defense</li>
-<li>Enterprise integration projects</li>
-<li>Legacy modernization</li>
-<li>Specification-driven development</li>
-<li>Controlled code generation environments</li>
-</ul>
-<p>Benefits</p>
-<ul>
-<li>Reproducible results</li>
-<li>LLM integration optional</li>
-<li>Maximal Simulation Coverage</li>
-<li>Reduced validation effort</li>
-<li>Improved software quality</li>
-<li>Full Auditability</li>
-<li>Full Transparency</li>
-<li>Provenance support</li>
-<li>Reduced governance risk</li>
-<li>Customer-controlled deployment</li>
-<li>No dependence on externally generated source code</li>
-<li>Mathematical Verification</li>
-<li>Fallback/Failover support inherent</li>
-</ul>
-<h2>Usage</h2>
-<p>Figures 5 and 6 show two different usage flows. Figure 5 shows LLM integration. Here the LLM serves as an analyst/orchestrator rather than generating code itself. It can assist in evaluating the code generated by AssuredCode and as the analyst can partition larger project coding tasks into modules for AssuredCode to generate and finally render or submit to a pipeline the completed code. This has been successfully tested with AWS Kiro and the AssuredMCP server is available for this purpose.</p>
-<p>Figure 5</p>
-<p>Raw specification submission is possible as well but the template repository creates institutional structure that raw specification submission does not. A template can embody the organization, s approved constraints, interfaces, ranges, dependencies, security requirements, review requirements, and deployment policies. Individual generations then supply the variable bindings. In the world of automation, the company will want a direct, clear way to know what exactly is going on. Best practices will mandate the template repository or a similar solution.</p>
-<p>Figure 6</p>
-</div>
-</div>
+
+<section class="block" id="assurance-lifecycle" aria-labelledby="lifecycle-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Three timescales of assurance</p>
+      <h2 id="lifecycle-title">Before generation. At generation. Before activation.</h2>
+      <p>A passing test at one stage is not a substitute for the others. Each stage addresses a different question and contributes evidence to the next decision.</p>
+    </div>
+    <ol class="process-stages">
+      <li><p class="eyebrow">01 / Design time</p><h3>What may be generated?</h3><p>Qualify templates and their permitted bindings using domain expertise, simulation, combinatorial testing, and formal reasoning where applicable.</p><p class="process-stage-result"><strong>Result:</strong> An approved generation space with defined constraints and a stated validation scope.</p></li>
+      <li><p class="eyebrow">02 / Generation time</p><h3>Does this artifact satisfy the specification?</h3><p>Normalize the specification, bind approved parameters, generate and compile the implementation, then apply structural and semantic checks and focused tests.</p><p class="process-stage-result"><strong>Result:</strong> A generated artifact linked to its specification, template version, and verification evidence.</p></li>
+      <li><p class="eyebrow">03 / Deployment time</p><h3>May this artifact become operational?</h3><p>Use shadow execution, policy checks, human-in-the-loop approval where required, and controlled activation. Continue monitoring with a rollback path.</p><p class="process-stage-result"><strong>Result:</strong> An explicit promotion decision, with unresolved obligations preventing activation.</p></li>
+    </ol>
+  </div>
 </section>
+
+<section class="block alt" aria-labelledby="templates-title">
+  <div class="wrap process-detail-grid">
+    <div>
+      <p class="eyebrow">Qualify the generation space</p>
+      <h2 id="templates-title">The template repository is a governance boundary.</h2>
+      <p>A specification template can encode approved interfaces, parameter ranges, dependencies, security constraints, review requirements, and deployment policies. Individual generations supply permitted variable bindings rather than redefining those rules.</p>
+      <p>Subject-matter experts define the intended behavior and operating envelope. Simulation and testing evaluate the candidate against a target environment. Where justified deductions establish additional cases from existing evidence, they can reduce redundant simulation; cases not covered by that reasoning still need validation.</p>
+      <p>Only qualified templates enter the approved repository. A mission or deployment selects the relevant subset and reviews whether its assumptions remain valid. Human control over qualification, selection, and requalification keeps the repository from becoming an unrestricted source of runtime behavior.</p>
+    </div>
+    <figure class="figure process-figure">
+      <a href="images/assuredprocess-certify.png" target="_blank" rel="noopener" aria-label="Open the template qualification diagram at full size in a new tab">
+        <img src="images/assuredprocess-certify.png" width="590" height="296" loading="lazy" alt="Template qualification flow: create a template, simulate against a target environment, deduce qualifying cases, and decide whether to admit it to the repository or reject it.">
+      </a>
+      <figcaption>Template qualification: simulation and review precede admission to the repository. “Certified” in the diagram denotes an internal qualification decision, not an independent regulatory certification.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="deployment-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Controlled operational use</p>
+      <h2 id="deployment-title">A new requirement is not permission to deploy.</h2>
+      <p>The deployment diagram shows blue retaining authoritative control of the actuators while green runs in shadow mode: its outputs are captured but not actuated. A certified router multicasts sensor frames to both paths so comparison and safety gates can evaluate green before any transfer of authority.</p>
+    </div>
+    <figure class="figure process-pipeline">
+      <a href="images/assuredprocess-deploy.png" target="_blank" rel="noopener" aria-label="Open the deployment pipeline diagram at full size in a new tab">
+        <img src="images/assuredprocess-deploy.png" width="781" height="348" loading="lazy" alt="Blue-green deployment: sensor frames reach authoritative blue and non-actuating shadow green; comparison and safety gates determine whether to switch authority to green or keep blue authoritative and queue the failure.">
+      </a>
+      <figcaption>Blue-green deployment: compare shadow outputs before switching authority. On a pass, green becomes authoritative and former blue is retained as failover. On a failure, blue remains authoritative and the failure is queued. Open the diagram for a full-size view.</figcaption>
+    </figure>
+    <div class="process-callout">
+      <h3>Unresolved evidence means no promotion.</h3>
+      <p>If required checks fail or proof obligations remain undischarged, the deployment gate refuses promotion and leaves the active partition unchanged. Rollback provides a separate recovery path after activation; it does not replace pre-deployment verification.</p>
+    </div>
+    <div class="btn-row"><a class="btn ghost" href="console_demo.html">Try the deployment console demo</a><a class="btn ghost" href="autonomous-systems.html">Explore autonomous-system architectures</a></div>
+    <p class="process-note">The console illustrates successful promotion and injected-fault refusal. Assurance is bounded by the qualified templates, operating assumptions, and checks actually implemented; the workflow does not establish universal correctness or regulatory compliance.</p>
+  </div>
+</section>
+
+<section class="block alt" aria-labelledby="repair-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Template repair &amp; requalification</p>
+      <h2 id="repair-title">Repair the candidate. Repeat the evidence.</h2>
+      <p>A failed template is a review item, not an approved implementation. The repair cycle preserves the distinction between proposing a change and authorizing its use.</p>
+    </div>
+    <ol class="process-repair">
+      <li><h3>Prepare &amp; evaluate</h3><p>Define the candidate specification template and simulation values, then run the qualification checks.</p></li>
+      <li><h3>Review failures</h3><p>Queue failed candidates for human or AI-assisted review according to customer policy. Decide whether repair is appropriate.</p></li>
+      <li><h3>Requalify or reject</h3><p>Resubmit repaired candidates through qualification. Admit successful candidates to the repository; reject those that cannot be qualified.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="integration-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Integration &amp; accountability</p>
+      <h2 id="integration-title">An LLM can assist. The controls still apply.</h2>
+      <p>An optional LLM can act as an analyst or orchestrator: help an engineer express requirements, partition work into modules, and submit specifications to AssuredCode. Direct specification submission is also possible. Neither route bypasses the template constraints or approval gates.</p>
+      <p>Keep the specification, template and artifact versions, verification results, approvals, and deployment receipts linked. That connected record supports investigation and review of both what changed and why it was permitted to run.</p>
+    </div>
+    <div class="cards">
+      <article class="card"><h3>AssuredCode</h3><p>Specification-driven deterministic generation, with a documented assurance procedure and validation-harness measurements.</p><a class="more" href="assured.html">Explore AssuredCode &rarr;</a><a class="more" href="assured.html#bench">View reported harness results &rarr;</a></article>
+      <article class="card"><h3>AssuredCode-C</h3><p>Apply controlled generation to constrained C environments, build-time pipelines, and governed programmatic generation in operational systems.</p><a class="more" href="assuredcode-c.html">Explore AssuredCode-C &rarr;</a></article>
+      <article class="card"><h3>Model-change audit trails</h3><p>See how authorization, reviewed code, component versions, and runtime state can form a connected governance record.</p><a class="more" href="functor.html#logging">Explore the logging example &rarr;</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" aria-labelledby="process-pilot-title">
+  <div class="wrap">
+    <p class="eyebrow">Plan a controlled pilot</p>
+    <h2 id="process-pilot-title">Start with the operating envelope.</h2>
+    <p class="process-intro">Bring your target environment, permitted adaptations, validation requirements, and approval policy. Discuss where template qualification and governed generation could fit your existing engineering process.</p>
+    <div class="btn-row"><a class="btn" href="mailto:jharby@functormodel.ai">Discuss AssuredProcess</a><a class="btn ghost" href="capabilities.html">View company capabilities</a></div>
+  </div>
+</section>
+</main>
+
 <footer class="site-footer">
 <div class="wrap">
 <div class="foot-grid">
@@ -116,3 +155,5 @@
 <div class="foot-bottom">&copy; 2026 Autonomic AI, LLC. All rights reserved.</div>
 </div>
 </footer>
+</body>
+</html>
