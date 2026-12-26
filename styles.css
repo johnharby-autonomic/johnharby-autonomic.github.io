@@ -121,3 +121,27 @@ section.block.alt{background:var(--bg-alt)}
   .nav-dd-label{width:100%;justify-content:flex-start}
   .nav-dd-menu{display:flex;position:static;background:transparent;border:0;box-shadow:none;padding:2px 0 2px 14px;min-width:0}
 }
+
+/* Capability statement: scoped layout, no external assets. */
+.capabilities-page .capability-intro{max-width:760px}
+.capabilities-page .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+.capabilities-page .capability-company{display:grid;grid-template-columns:3fr 2fr;gap:48px;align-items:start}
+.capabilities-page .capability-facts{margin:24px 0 0}
+.capabilities-page .capability-facts > div{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.capabilities-page dt{font-weight:600}
+.capabilities-page dd{margin:0;color:var(--ink-soft);overflow-wrap:anywhere}
+.capabilities-page address{font-style:normal;line-height:2;overflow-wrap:anywhere}
+.capabilities-page .capability-contact-note{margin:20px 0 0;font-size:.9rem}
+.capabilities-page #company-information{scroll-margin-top:88px}
+.capabilities-page a:focus-visible,.capabilities-page button:focus-visible{outline:2px solid var(--gold-text);outline-offset:4px}
+@media (max-width:960px){
+  .capabilities-page .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:760px){
+  .capabilities-page .cards,.capabilities-page .capability-company{grid-template-columns:minmax(0,1fr)}
+  .capabilities-page .capability-company{gap:28px}
+  .capabilities-page .hero{padding:48px 0}
+}
+@media (max-width:380px){
+  .capabilities-page .capability-facts > div{grid-template-columns:minmax(0,1fr);gap:4px}
+}
