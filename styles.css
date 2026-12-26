@@ -243,3 +243,16 @@ section.block.alt{background:var(--bg-alt)}
   .process-page .hero{padding:48px 0}
   .process-page .process-repair{gap:16px}
 }
+
+/* About: a focused company and founder narrative. */
+.about-page .about-reading{max-width:848px}
+.about-page .hero h1{font-size:clamp(2.3rem,4.5vw,3.6rem);letter-spacing:-.035em}
+.about-page .about-subheading{margin-top:28px}
+.about-page .about-experience{padding-left:20px;color:var(--ink-soft);margin:20px 0 24px}
+.about-page .about-experience li{margin-bottom:14px}
+.about-page strong{color:var(--ink)}
+.about-page a:focus-visible,.about-page button:focus-visible{outline:2px solid var(--gold-text);outline-offset:4px}
+@media(max-width:760px){
+  .about-page .hero{padding:48px 0}
+  .about-page section.block{padding:44px 0}
+}
