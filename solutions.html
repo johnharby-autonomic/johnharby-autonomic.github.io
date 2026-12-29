@@ -4,20 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Solutions | Autonomic AI, LLC</title>
-<meta name="description" content="Featuring AI code generation with Six Sigma reliability mathematically proven.">
+<meta name="description" content="Explore industry applications for deterministic code generation, governed model evolution, and autonomous systems—from clinical research and finance to robotics and edge AI.">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="solutions-page">
+<a class="solutions-skip" href="#main-content">Skip to content</a>
 
 <header class="site-header">
   <div class="wrap nav">
     <a class="brand" href="index.html">Autonomic AI</a>
-    <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">&#9776;</button>
+    <button type="button" class="nav-toggle" aria-label="Menu" aria-controls="nav" aria-expanded="false" onclick="this.setAttribute('aria-expanded', document.getElementById('nav').classList.toggle('open'))">&#9776;</button>
     <nav class="nav-links" id="nav">
       <a href="index.html">Home</a>
       <a href="about.html">About</a>
       <a href="capabilities.html">Capabilities</a>
-          <div class="nav-dd"><button type="button" class="nav-dd-label" aria-haspopup="true">Assured <span class="caret">▾</span></button><div class="nav-dd-menu"><a href="assuredprocess.html">AssuredProcess</a><a href="assured.html">AssuredCode</a><a href="assuredcode-c.html">AssuredCode-C</a><a href="assured-test.html">AssuredTest</a></div></div>
+          <div class="nav-dd"><button type="button" class="nav-dd-label" aria-haspopup="true">Assured <span class="caret">▾</span></button><div class="nav-dd-menu"><a href="assuredprocess.html">AssuredProcess</a><a href="assured.html">AssuredCode</a><a href="assuredcode-c.html">AssuredCode-C</a><a href="assured-test.html">AssuredTest</a><a href="autonomous-systems.html">Autonomous Systems</a></div></div>
       <a href="functor.html">Functor Models</a>
       <a href="lop.html">LOP</a>
       <a href="customers.html">Customers</a>
@@ -25,41 +26,113 @@
   </div>
 </header>
 
-<section class="hero">
-  <div class="wrap">
-    <h1>AI Solutions in Industries</h1>
-    <p class="lead">MEDICAL</p>
+<main id="main-content">
+<section class="hero solutions-hero" aria-labelledby="solutions-title">
+  <div class="wrap solutions-hero-grid">
+    <div>
+      <p class="eyebrow">Industry solutions</p>
+      <h1 id="solutions-title">Start with the problem.<br><span>Engineer the assurance.</span></h1>
+      <p class="lead">Controlled software generation. Composable models. Adaptation you can trace.</p>
+      <p class="solutions-intro">Connect Autonomic AI’s products and architectural approaches to the work your organization needs to do. Start with one bounded workflow, define what may change, and establish the evidence required before it becomes operational.</p>
+      <div class="btn-row"><a class="btn" href="#industries">Explore applications</a><a class="btn ghost" href="mailto:jharby@functormodel.ai?subject=Industry%20solution%20discussion">Discuss your use case</a></div>
+    </div>
+    <aside class="solutions-start" aria-labelledby="start-title">
+      <p class="eyebrow">Find your starting point</p>
+      <h2 id="start-title">What needs to change?</h2>
+      <a href="assured.html"><strong>The software</strong><span>Specification-driven generation with AssuredCode <span aria-hidden="true">&rarr;</span></span></a>
+      <a href="autonomous-systems.html"><strong>The machine’s repertoire</strong><span>Bounded runtime extension with AssuredCode-C <span aria-hidden="true">&rarr;</span></span></a>
+      <a href="functor.html"><strong>The model architecture</strong><span>Composable capabilities with Functor Models <span aria-hidden="true">&rarr;</span></span></a>
+      <a href="assuredprocess.html"><strong>The change process</strong><span>Qualification and deployment gates with AssuredProcess <span aria-hidden="true">&rarr;</span></span></a>
+    </aside>
   </div>
 </section>
 
-<section class="content">
+<section class="block" id="industries" aria-labelledby="industries-title">
   <div class="wrap">
-    <div class="prose">
-      <p>Clinical Graph</p>
-      <p>For patients on a clinical trial who are hospitalized, this assigns a micro function model to each patient and creates daily graphs of statistics available for that patient. More complex alerting scenarios covering combinatorics of patient vitals are easily supported. The researcher can now obtain a daily graph of vitals and other statistics rather than isolated data points. Although subtle, this can make a meaningful difference. The inherent one-shot learning makes it simple to integrate the model with a feed of instrument data so the model learns dynamically.</p>
-      <p>Emergency Hospital Response</p>
-      <p>This demonstration</p>
-      <p>DRUG DISCOVERY</p>
-      <p>Drug discovery and related life science workflows often combine heterogeneous computational methods, including statistical models, graph-based representations, mechanistic simulations, and domain-specific rules. A functor model architecture provides a structured framework for composing, governing, and versioning these diverse components while preserving traceability and reproducibility across model updates. This architectural separation allows individual components to evolve independently while maintaining a consistent interface for downstream analysis and decision support.</p>
-      <p>CYBERSECURITY</p>
-      <p>BioGuard, Halt ATO</p>
-      <p>BioGuard is a behavioral biometrics SDK for mobile banking apps. It is unique in that all operations run on the device. There is no exposure of sensitive personal data via calls to cloud systems or anything external to the phone.</p>
-      <p>Fraud Detection</p>
-      <p>The annual cost of fraud globally exceeds $5 trillion. US banks are losing billions annually. We specialize in real-time fraud detection systems and have designed an auto-evolving system. Please contact us if you have needs in this area.</p>
-      <p>ENVIRONMENTAL</p>
-      <p>The Integration of Bioinformatics and Cheminformatics</p>
-      <p>Nobel Laureate Walter Gilbert had the brilliant idea that we could provide an integration platform for bio and cheminformatics that would enable personalized medical research. Lion Bioscience undertook the implementation.</p>
-      <p>The same idea carries over into biofuels and agricultural research. Rather than human DNA, we look at plant DNA and seek alternatives to fossil fuels. The platform is also easier to achieve, as there are fewer applications to integrate and data is not restricted in the manner it is in medical research.</p>
-      <p>Autonomic AI is investigating this space and seeking opportunities to motivate development.</p>
-      <p>EDGE</p>
-      <p>Functor models created by Autonomic AI deliver significant advantages for Edge AI:</p>
-      <ul><li>Edge AI devices are battery dependent, smartphones, EVs, robotics and others all run on battery power. Functor models use less energy and have less impact on the critical battery that powers the device.</li><li>Functor models are capable of batch learning but are naturally suited to one-shot learning, meaning they can learn unit by unit from streaming data.</li><li>The Functor Model Architecture supports many model types. Functor Micro Models are ideal for edge AI deployments.</li></ul>
-      <p>FINANCE</p>
-      <p>The Autonomic AI approach to AI in finance emphasizes transparency and simplifies auditing so that regulatory requirements can be satisfied, in contrast to other approaches that leave auditors and monitors in a cloud of obscurity. Specific areas of applicability include:</p>
-      <ul><li>Insurance Actuarial</li><li>Stock Market, Robo Advisors / Algorithmic Trading</li><li>Banking</li><li>Automated Reporting</li><li>Cybersecurity</li></ul>
+    <div class="section-head">
+      <p class="eyebrow">Application areas</p>
+      <h2 id="industries-title">Different domains. Explicit boundaries.</h2>
+      <p>These are application concepts and areas for collaboration—not claims of production deployments, clinical validation, or regulatory approval. Each engagement needs its own data, integration, and acceptance criteria.</p>
+    </div>
+    <div class="cards solutions-industries">
+      <article class="card" id="clinical-research" aria-labelledby="clinical-title">
+        <p class="eyebrow">01 / Clinical research</p>
+        <h3 id="clinical-title">Connect observations over time.</h3>
+        <p>The Clinical Graph concept organizes patient-specific observations into longitudinal views rather than isolated data points. A patient-level micro model could connect instrument feeds, daily statistics, and study-defined event rules for researcher review.</p>
+        <p class="solutions-boundary"><strong>Evaluation focus:</strong> Data provenance, missing observations, consent and access controls, and validation of any alert logic. This is a research-workflow concept, not a diagnostic or treatment system.</p>
+        <a class="more" href="functor.html">Explore the model architecture <span aria-hidden="true">&rarr;</span></a>
+      </article>
+      <article class="card" id="drug-discovery" aria-labelledby="discovery-title">
+        <p class="eyebrow">02 / Drug discovery</p>
+        <h3 id="discovery-title">Compose the research workflow.</h3>
+        <p>Bring statistical models, graph representations, mechanistic simulations, and domain rules into a versioned architecture. Personalized-medicine research could use this separation to connect molecular and patient-specific data with focused prediction components.</p>
+        <p class="solutions-boundary"><strong>Evaluation focus:</strong> Preserve datasets, component versions, assumptions, and reproducible outputs. Neural-network predictions of molecular effects or body chemistry remain hypotheses requiring independent validation.</p>
+        <a class="more" href="lop.html">Explore composed AI workflows <span aria-hidden="true">&rarr;</span></a>
+      </article>
+      <article class="card" id="cybersecurity" aria-labelledby="security-title">
+        <p class="eyebrow">03 / Cybersecurity &amp; fraud</p>
+        <h3 id="security-title">Evaluate behavior close to its source.</h3>
+        <p>BioGuard is described as an on-device behavioral biometrics SDK for mobile banking. That local-processing approach provides a starting point for discussing account-takeover detection and device-side evaluation of behavioral signals.</p>
+        <p class="solutions-boundary"><strong>Evaluation focus:</strong> Verify actual data flows, detection quality, false positives, and update controls. On-device inference alone does not establish privacy or security for the whole application.</p>
+        <a class="more" href="mailto:jharby@functormodel.ai?subject=BioGuard%20and%20fraud%20detection">Discuss BioGuard &amp; fraud detection <span aria-hidden="true">&rarr;</span></a>
+      </article>
+      <article class="card" id="environmental" aria-labelledby="environment-title">
+        <p class="eyebrow">04 / Environmental research</p>
+        <h3 id="environment-title">Link biological and chemical insight.</h3>
+        <p>Explore integration of bioinformatics, cheminformatics, and experimental data for agricultural and biofuel research. A compositional architecture could let specialist models evolve independently while preserving the interfaces used by downstream analysis.</p>
+        <p class="solutions-boundary"><strong>Evaluation focus:</strong> Agree on shared representations, dataset lineage, and reproducibility before adding prediction components. This is an exploratory collaboration area, not a packaged research platform.</p>
+        <a class="more" href="mailto:jharby@functormodel.ai?subject=Environmental%20research%20collaboration">Discuss a research collaboration <span aria-hidden="true">&rarr;</span></a>
+      </article>
+      <article class="card" id="edge-ai" aria-labelledby="edge-title">
+        <p class="eyebrow">05 / Edge AI &amp; robotics</p>
+        <h3 id="edge-title">Extend capability within device limits.</h3>
+        <p>Evaluate focused micro models and deterministic C generation for constrained devices. In an autonomous architecture, retain resident functions, reuse approved implementations, and request bounded new behavior only when an existing implementation is insufficient.</p>
+        <p class="solutions-boundary"><strong>Evaluation focus:</strong> Measure end-to-end latency, memory, and energy on the target hardware. Keep independent safety functions and require verification before any generated candidate gains execution authority.</p>
+        <a class="more" href="autonomous-systems.html">Explore autonomous-system architectures <span aria-hidden="true">&rarr;</span></a>
+      </article>
+      <article class="card" id="finance" aria-labelledby="finance-title">
+        <p class="eyebrow">06 / Financial services</p>
+        <h3 id="finance-title">Make model-driven work reviewable.</h3>
+        <p>Explore traceable components for actuarial analysis, banking analytics, fraud review, and automated reporting. Record which data, rules, model versions, and approvals produced a result so reviewers can investigate changes.</p>
+        <p class="solutions-boundary"><strong>Evaluation focus:</strong> Define reconciliation checks, access controls, validation scope, and human review. Traceability supports audit work; it does not by itself establish regulatory compliance or justify automated financial decisions.</p>
+        <a class="more" href="functor.html#logging">Explore model-change audit trails <span aria-hidden="true">&rarr;</span></a>
+      </article>
     </div>
   </div>
 </section>
+
+<section class="block alt" aria-labelledby="approach-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">From concept to evidence</p>
+      <h2 id="approach-title">Prove the fit before expanding the scope.</h2>
+      <p>A useful pilot answers a specific question under stated conditions. It should make the integration costs and limitations visible alongside any improvement.</p>
+    </div>
+    <ol class="solutions-steps">
+      <li><p class="eyebrow">01 / Define</p><h3>Choose one workflow.</h3><p>Identify the current baseline, permitted inputs and outputs, operating limits, and the person responsible for acceptance.</p></li>
+      <li><p class="eyebrow">02 / Integrate</p><h3>Set the control boundaries.</h3><p>Choose the components, version the specifications and data, and define approval, rejection, and recovery paths.</p></li>
+      <li><p class="eyebrow">03 / Evaluate</p><h3>Measure the complete path.</h3><p>Compare quality, resource use, and operational effort with the baseline. Document failures and unresolved obligations before deciding whether to proceed.</p></li>
+    </ol>
+    <div class="btn-row"><a class="btn ghost" href="assuredprocess.html">Explore the assurance lifecycle</a><a class="btn ghost" href="capabilities.html">View company capabilities</a></div>
+  </div>
+</section>
+
+<section class="block solutions-contact" aria-labelledby="contact-title">
+  <div class="wrap solutions-contact-grid">
+    <div>
+      <p class="eyebrow">Build a focused pilot</p>
+      <h2 id="contact-title">Bring a problem worth solving.</h2>
+      <p>Tell us what your current system cannot do, what must remain under control, and how you would judge a successful result. We can discuss whether the products and architectural approaches fit your requirements.</p>
+      <div class="btn-row"><a class="btn" href="mailto:jharby@functormodel.ai?subject=Industry%20solution%20pilot">Discuss a solution pilot</a><a class="btn ghost" href="assuredcode-c.html">Explore AssuredCode-C</a></div>
+    </div>
+    <aside class="solutions-brief" aria-labelledby="brief-title">
+      <h3 id="brief-title">A useful first conversation</h3>
+      <ul><li>The workflow and its current limitations</li><li>Available data and integration points</li><li>Safety, privacy, and review requirements</li><li>Target environment and resource budgets</li><li>Measurable acceptance criteria</li></ul>
+      <p>Start with a non-sensitive summary; agree on appropriate handling before sharing restricted data.</p>
+    </aside>
+  </div>
+</section>
+</main>
 
 <footer class="site-footer">
   <div class="wrap">

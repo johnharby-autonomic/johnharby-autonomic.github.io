@@ -3,21 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Autonomous Support | Autonomic AI, LLC</title>
-<meta name="description" content="Description of how AssuredCode-C fits into autonomous systems response">
+<title>Autonomous Systems with AssuredCode-C | Autonomic AI, LLC</title>
+<meta name="description" content="Extend autonomous systems with deterministic C generation: execute resident functions, reuse verified implementations, and govern new behavior before activation.">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="autonomy-page">
+<a class="autonomy-skip" href="#main-content">Skip to content</a>
 
 <header class="site-header">
   <div class="wrap nav">
     <a class="brand" href="index.html">Autonomic AI</a>
-    <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">&#9776;</button>
+    <button type="button" class="nav-toggle" aria-label="Menu" aria-controls="nav" aria-expanded="false" onclick="this.setAttribute('aria-expanded', document.getElementById('nav').classList.toggle('open'))">&#9776;</button>
     <nav class="nav-links" id="nav">
       <a href="index.html">Home</a>
       <a href="about.html">About</a>
       <a href="capabilities.html">Capabilities</a>
-          <div class="nav-dd"><button type="button" class="nav-dd-label" aria-haspopup="true">Assured <span class="caret">▾</span></button><div class="nav-dd-menu"><a href="assuredprocess.html">AssuredProcess</a><a href="assured.html">AssuredCode</a><a href="assuredcode-c.html">AssuredCode-C</a><a href="assured-test.html">AssuredTest</a></div></div>
+          <div class="nav-dd"><button type="button" class="nav-dd-label" aria-haspopup="true">Assured <span class="caret">▾</span></button><div class="nav-dd-menu"><a href="assuredprocess.html">AssuredProcess</a><a href="assured.html">AssuredCode</a><a href="assuredcode-c.html">AssuredCode-C</a><a href="assured-test.html">AssuredTest</a><a href="autonomous-systems.html" class="active" aria-current="page">Autonomous Systems</a></div></div>
       <a href="functor.html">Functor Models</a>
       <a href="lop.html">LOP</a>
       <a href="customers.html">Customers</a>
@@ -25,36 +26,132 @@
   </div>
 </header>
 
-<section class="hero">
+<main id="main-content">
+<section class="hero autonomy-hero" aria-labelledby="autonomy-title">
   <div class="wrap">
-    <h1>Autonomous Systems using AssuredCode-C</h1>
-    
-  </div>
-</section>
-
-<section class="content">
-  <div class="wrap">
-    <div class="prose">
-      <h2 style="text-align: center;">New Autonomous Systems</h2>
-      <p>The diagram below illustrates a greenfield autonomous architecture designed around AssuredCode-C, s deterministic runtime code generation capabilities. Rather than requiring every possible response to be developed and deployed in advance, the controller selects among three execution paths: resident functions for routine or safety-critical operations, a verified executable cache for previously generated behaviors, and AssuredCode-C for requirements that cannot be satisfied by an existing implementation.</p>
-      <p>When new behavior is required, the controller constructs a bounded specification and submits it to AssuredCode-C for generation. The resulting implementation undergoes verification and controlled blue-green deployment, including shadow testing before promotion. Verified implementations may subsequently be retained for reuse, reducing unnecessary regeneration. The controller maintains operational authority throughout, including approval, override, and rollback, while independent safety functions remain available.</p>
-      <p>The Verified Executable Cache is designed to prevent drift by binding each immutable artifact to its specification, verification evidence, platform requirements, and approved operating envelope. Reuse is permitted only while those conditions remain satisfied; changes require renewed verification and approval. This allows the system, s repertoire to grow without silently changing the meaning or authorized scope of previously verified capabilities.</p><br>
-      <a href="images/ACC-greenfield.png" target="_blank" rel="noopener">
-        <img src="images/ACC-greenfield.png"
-          alt="Demo screen for AssuredCode-C — greenfield click to view full size"
-          title="Click to open full-size image in a new tab">
-      </a>
-      <h2>Extending Existing Systems</h2>
-      <p>The diagram below illustrates how AssuredCode-C can extend an existing autonomous system by providing dynamically generated executable behavior when preconfigured responses are insufficient. Sensors continuously collect telemetry and environmental data, which are evaluated by the system, s controller or decision-support model. When an appropriate preconfigured response is available, the controller selects it for execution through the existing runtime. When no suitable response exists, the controller constructs a specification using a qualified template, incorporating the required behavior, operational parameters, and safety constraints.</p>
-      <p>The specification is submitted to AssuredCode-C, which deterministically generates the required executable logic. Following verification and controlled deployment, the new behavior becomes available for execution under the controller, s authority. This hybrid architecture preserves existing, validated capabilities while extending the system, s ability to respond to previously unanticipated conditions, without requiring every possible response to be developed and deployed in advance.</p><br>
-      <a href="images/ACC-brownfield.png" target="_blank" rel="noopener">
-        <img src="images/ACC-brownfield.png"
-          alt="Demo screen for AssuredCode-C — brownfield click to view full size"
-          title="Click to open full-size image in a new tab">
-      </a>
+    <p class="eyebrow">AssuredCode-C / Autonomous systems</p>
+    <div class="autonomy-hero-grid">
+      <div>
+        <h1 id="autonomy-title">New conditions.<br>New code.<br><span>Controlled execution.</span></h1>
+        <p class="lead">Extend what an autonomous system can do—not just what it can recognize.</p>
+        <p>AssuredCode-C brings deterministic C generation into a governed response loop. When an existing implementation cannot meet a requirement, the controller can request a new one from a bounded specification, then route it through verification and deployment gates before use.</p>
+        <div class="btn-row"><a class="btn" href="mailto:jharby@functormodel.ai?subject=AssuredCode-C%20autonomy%20pilot">Discuss your system</a><a class="btn ghost" href="#architectures">Explore the architectures</a></div>
+      </div>
+      <aside class="autonomy-resolver" aria-labelledby="resolver-title">
+        <p class="eyebrow">The execution decision</p>
+        <h2 id="resolver-title">Three paths.<br>One authority.</h2>
+        <ol>
+          <li><span class="autonomy-path">01 / Execute</span><strong>Use a resident function.</strong><p>Keep established operations on their existing path.</p></li>
+          <li><span class="autonomy-path">02 / Reuse</span><strong>Find a verified implementation.</strong><p>Match the specification, platform, and approved envelope.</p></li>
+          <li><span class="autonomy-path">03 / Generate</span><strong>Request bounded new behavior.</strong><p>Verify and authorize before activation.</p></li>
+        </ol>
+        <p class="autonomy-authority">The controller retains approval, override, and rollback authority.</p>
+      </aside>
     </div>
   </div>
 </section>
+
+<section class="block" aria-labelledby="value-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">From a decision to an implementation</p>
+      <h2 id="value-title">A new requirement need not mean a full software release.</h2>
+      <p>A controller can identify a needed response without having an executable implementation for it. The architectural opportunity is to generate that implementation within an approved space of behaviors, rather than hand-code every permitted variation in advance.</p>
+    </div>
+    <div class="autonomy-value-grid">
+      <div><h3>Keep what already works</h3><p>Resident functions handle established operations. Generation is an extension path, not a replacement for the control stack or independent safety functions.</p></div>
+      <div><h3>Make adaptation explicit</h3><p>Use qualified templates to constrain interfaces, parameters, and operating limits. An unmatched event is a request for evaluation—not permission to run arbitrary code.</p></div>
+      <div><h3>Retain what was approved</h3><p>Bind reusable artifacts to their specifications and evidence. Expand the available repertoire without silently changing an implementation’s authorized scope.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="applications" aria-labelledby="applications-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Where to evaluate it</p>
+      <h2 id="applications-title">Across machines that sense, decide, and act.</h2>
+      <p>Potential pilot areas—not claims of customer deployments, packaged integrations, or certified capabilities. Each requires domain-specific templates, target-platform validation, and an explicit safety case.</p>
+    </div>
+    <div class="cards autonomy-applications">
+      <article class="card"><p class="eyebrow">Robotics</p><h3>Adapt a bounded task</h3><p>Evaluate approved handling or inspection routines as workcell conditions change, while retaining collision avoidance and emergency stops outside the generation path.</p></article>
+      <article class="card"><p class="eyebrow">Vehicles &amp; mobility</p><h3>Extend support functions</h3><p>Explore diagnostics and telemetry-processing logic for new operating conditions, starting in simulation or shadow mode rather than live driving control.</p></article>
+      <article class="card"><p class="eyebrow">Aerospace &amp; space</p><h3>Respond to equipment state</h3><p>Evaluate constrained telemetry analysis and maintenance-support routines against platform limits and reviewed fault scenarios.</p></article>
+      <article class="card"><p class="eyebrow">Manufacturing</p><h3>Handle process variation</h3><p>Explore inspection and equipment-monitoring logic for approved process changes without replacing established machine-safety controls.</p></article>
+      <article class="card"><p class="eyebrow">Energy &amp; infrastructure</p><h3>Refine monitoring behavior</h3><p>Evaluate bounded sensor-processing and diagnostic routines as asset conditions change, with operational interlocks retained independently.</p></article>
+      <article class="card"><p class="eyebrow">Defense support</p><h3>Support readiness &amp; logistics</h3><p>Explore equipment diagnostics, maintenance support, and logistics automation under program-specific authorization and validation requirements.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="architectures" aria-labelledby="architectures-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Two integration paths</p>
+      <h2 id="architectures-title">Design it in. Or extend what you have.</h2>
+      <p>These reference architectures show where generation fits. The controller chooses the response path; the surrounding assurance process determines whether a generated candidate may become operational.</p>
+    </div>
+    <div class="autonomy-architecture" id="greenfield">
+      <p class="eyebrow">01 / New systems</p>
+      <h3>Build around execution, reuse, and generation.</h3>
+      <p class="autonomy-reading">A greenfield design makes all three paths explicit. Sensors inform the controller, which resolves the requirement against resident functions and the verified executable cache before requesting generation. New candidates enter controlled runtime execution only after the required evidence and approvals.</p>
+      <figure class="figure autonomy-diagram">
+        <a href="images/ACC-greenfield.png" target="_blank" rel="noopener" aria-label="Open the greenfield autonomous-system architecture at full size in a new tab">
+          <img src="images/ACC-greenfield.png" width="1139" height="656" loading="lazy" alt="Greenfield architecture: sensors feed a controller and execution resolver, which selects resident functions, a verified executable cache, or AssuredCode-C generation followed by verification and controlled deployment. Runtime feedback returns to the controller.">
+        </a>
+        <figcaption>New-system architecture: three execution paths with controller authority and runtime feedback. <a href="images/ACC-greenfield.png" target="_blank" rel="noopener">View full-size diagram (new tab)</a>.</figcaption>
+      </figure>
+      <div class="autonomy-callout"><h4>A cache of approved artifacts—not accumulated drift.</h4><p>Bind each immutable artifact to its specification, template and toolchain versions, verification evidence, platform requirements, and approved operating envelope. Reuse requires those conditions to remain valid; changes require renewed verification and approval.</p></div>
+    </div>
+    <div class="autonomy-architecture" id="brownfield">
+      <p class="eyebrow">02 / Existing systems</p>
+      <h3>Add a governed extension path. Preserve the baseline.</h3>
+      <p class="autonomy-reading">An existing controller continues to select preconfigured responses for known conditions. Where no suitable implementation exists, it can construct a specification from a qualified template and submit it to AssuredCode-C. The generated candidate must pass the same verification and activation policy before joining the execution path.</p>
+      <figure class="figure autonomy-diagram">
+        <a href="images/ACC-brownfield.png" target="_blank" rel="noopener" aria-label="Open the existing-system extension architecture at full size in a new tab">
+          <img src="images/ACC-brownfield.png" width="1185" height="601" loading="lazy" alt="Existing-system architecture: sensors feed a controller; known events use a preconfigured choice table, while unmatched events trigger a dynamic specification and AssuredCode-C generation for the execution host.">
+        </a>
+        <figcaption>Existing-system architecture: retain the preconfigured path and add generation for unmatched requirements. <a href="images/ACC-brownfield.png" target="_blank" rel="noopener">View full-size diagram (new tab)</a>.</figcaption>
+      </figure>
+      <p class="autonomy-note">The simplified extension diagram omits verification and deployment gates; these are still required. “Dynamic fallback” is not an emergency-response guarantee. If a candidate cannot be approved within the available time, the system must retain its established safe response.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" aria-labelledby="control-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Adaptation without surrendering authority</p>
+      <h2 id="control-title">Generation proposes. The gates decide.</h2>
+      <p>Deterministic generation is not, by itself, proof of system safety. Assurance depends on the qualified specification space, evidence, target environment, and controls actually implemented.</p>
+    </div>
+    <ol class="autonomy-gates">
+      <li><h3>Bound the request</h3><p>Specify permitted behavior, interfaces, parameter ranges, resource limits, and the conditions that require rejection or escalation.</p></li>
+      <li><h3>Verify the candidate</h3><p>Link the artifact to its specification and versions. Apply the required compilation, analysis, tests, and proof obligations.</p></li>
+      <li><h3>Observe before authority</h3><p>Run the candidate in shadow mode with outputs captured but not actuated. Promote only after policy checks and required approvals.</p></li>
+      <li><h3>Monitor &amp; recover</h3><p>Retain the approved baseline, independent safety functions, and rollback path. Failed gates leave the candidate inactive.</p></li>
+    </ol>
+    <div class="btn-row"><a class="btn ghost" href="assuredprocess.html">Explore the assurance lifecycle</a><a class="btn ghost" href="console_demo.html">Try the deployment console demo</a></div>
+    <p class="autonomy-note">The console is an illustrative workflow, not evidence of a deployed autonomous system. Generation time is only one part of response time: compilation, verification, shadow evaluation, and approval must also fit the application’s timing budget.</p>
+  </div>
+</section>
+
+<section class="block autonomy-pilot" aria-labelledby="pilot-title">
+  <div class="wrap autonomy-pilot-grid">
+    <div>
+      <p class="eyebrow">Start with one bounded capability</p>
+      <h2 id="pilot-title">What can’t your system do today?</h2>
+      <p>Bring one unmet requirement and the conditions under which a new implementation would be allowed to run. Start in simulation or a non-actuating environment, then evaluate the complete path—not just code generation.</p>
+      <div class="btn-row"><a class="btn" href="mailto:jharby@functormodel.ai?subject=AssuredCode-C%20autonomy%20pilot">Plan an autonomy pilot</a><a class="btn ghost" href="assuredcode-c.html">Explore AssuredCode-C</a></div>
+    </div>
+    <div class="autonomy-pilot-brief">
+      <h3>Your pilot brief</h3>
+      <ul><li>Target processor, runtime, and interfaces</li><li>One behavior and its permitted operating envelope</li><li>Latency, memory, and energy budgets</li><li>Required evidence and approval authority</li><li>Baseline behavior, rejection policy, and rollback</li></ul>
+      <p>Success means a measurable, authorized extension—not unrestricted self-modification.</p>
+    </div>
+  </div>
+</section>
+</main>
 
 <footer class="site-footer">
   <div class="wrap">

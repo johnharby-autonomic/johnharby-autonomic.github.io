@@ -276,3 +276,103 @@ section.block.alt{background:var(--bg-alt)}
   .lop-page .lop-roles > div,.lop-page .cards{grid-template-columns:minmax(0,1fr)}
   .lop-page .lop-roles > div{gap:8px}
 }
+
+/* Autonomous systems: page-scoped architecture and application narrative.
+   Session designation: Not a Contribution. */
+.autonomy-page .autonomy-skip{position:absolute;left:24px;top:-100px;z-index:100;background:var(--accent);color:var(--btn-ink);padding:12px 20px;border-radius:8px}
+.autonomy-page .autonomy-skip:focus{top:10px}
+.autonomy-page .autonomy-hero{background:radial-gradient(ellipse at 90% 15%,rgba(95,190,147,.08),transparent 55%),linear-gradient(180deg,var(--bg-alt),var(--bg))}
+.autonomy-page .autonomy-hero-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:56px;align-items:center}
+.autonomy-page .hero h1{font-size:clamp(2.5rem,4.6vw,3.8rem);line-height:1.07;letter-spacing:-.04em;margin:8px 0 24px}
+.autonomy-page .hero h1 span{color:var(--gold-text)}
+.autonomy-page .autonomy-resolver{background:var(--card);border:1px solid var(--line-strong);border-top:3px solid var(--accent);border-radius:var(--radius);padding:28px}
+.autonomy-page .autonomy-resolver h2{font-size:1.7rem}
+.autonomy-page .autonomy-resolver ol{list-style:none;margin:24px 0 0;padding:0}
+.autonomy-page .autonomy-resolver li{padding:16px 0;border-top:1px solid var(--line)}
+.autonomy-page .autonomy-resolver li p{margin:4px 0 0;font-size:.9rem}
+.autonomy-page .autonomy-path{display:block;color:var(--green);font-size:.75rem;text-transform:uppercase;font-weight:700;letter-spacing:.1em;margin-bottom:5px}
+.autonomy-page .autonomy-authority{border-top:1px solid var(--line);padding-top:16px;font-size:.85rem;color:var(--gold-text);margin:0}
+.autonomy-page .autonomy-value-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:32px}
+.autonomy-page .autonomy-value-grid > div{border-top:1px solid var(--accent);padding-top:24px}
+.autonomy-page .autonomy-applications{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.autonomy-page .autonomy-applications .card{padding:26px}
+.autonomy-page .autonomy-applications .card p:last-child{margin-bottom:0}
+.autonomy-page .autonomy-reading{max-width:850px}
+.autonomy-page .autonomy-architecture{margin-top:40px;padding-top:32px;border-top:1px solid var(--line)}
+.autonomy-page .autonomy-architecture > h3{font-size:1.6rem}
+.autonomy-page .autonomy-diagram{margin:28px 0 20px}
+.autonomy-page .autonomy-diagram img{display:block;width:100%;height:auto;border:1px solid var(--line-strong);border-radius:var(--radius)}
+.autonomy-page .autonomy-diagram figcaption{text-align:left;margin-top:12px}
+.autonomy-page .autonomy-callout{border-left:3px solid var(--accent);background:var(--card);padding:22px 26px;margin-top:24px}
+.autonomy-page .autonomy-callout h4{margin:0 0 8px;font-size:1.1rem}
+.autonomy-page .autonomy-callout p{margin:0}
+.autonomy-page .autonomy-note{font-size:.9rem;max-width:920px;margin:24px 0 0}
+.autonomy-page .autonomy-gates{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;padding-left:22px;color:var(--gold-text);margin:36px 0 0}
+.autonomy-page .autonomy-gates li{padding-left:5px}
+.autonomy-page .autonomy-gates h3{font-size:1.15rem}
+.autonomy-page .autonomy-pilot{background:linear-gradient(120deg,var(--bg-alt),var(--bg))}
+.autonomy-page .autonomy-pilot-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:56px}
+.autonomy-page .autonomy-pilot-brief{border-left:1px solid var(--line-strong);padding-left:32px}
+.autonomy-page .autonomy-pilot-brief ul{padding-left:20px;color:var(--ink-soft)}
+.autonomy-page .autonomy-pilot-brief li{margin-bottom:8px}
+.autonomy-page .autonomy-pilot-brief p{font-size:.9rem;color:var(--gold-text)}
+.autonomy-page section[id],.autonomy-page main,.autonomy-page .autonomy-architecture{scroll-margin-top:88px}
+.autonomy-page a:focus-visible,.autonomy-page button:focus-visible{outline:2px solid var(--gold-text);outline-offset:4px}
+@media(max-width:960px){
+  .autonomy-page .autonomy-hero-grid{gap:28px;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+  .autonomy-page .autonomy-applications,.autonomy-page .autonomy-gates{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  .autonomy-page .hero{padding:44px 0}
+  .autonomy-page section.block{padding:44px 0}
+  .autonomy-page .autonomy-hero-grid,.autonomy-page .autonomy-value-grid,.autonomy-page .autonomy-applications,.autonomy-page .autonomy-gates,.autonomy-page .autonomy-pilot-grid{grid-template-columns:minmax(0,1fr)}
+  .autonomy-page .autonomy-resolver{margin-top:8px}
+  .autonomy-page .autonomy-gates{gap:16px}
+  .autonomy-page .autonomy-pilot-grid{gap:32px}
+  .autonomy-page .autonomy-pilot-brief{border-left:0;border-top:1px solid var(--line-strong);padding:24px 0 0}
+  .autonomy-page .btn-row .btn{max-width:100%;text-align:center}
+}
+@media(prefers-reduced-motion:reduce){html:has(.autonomy-page){scroll-behavior:auto}}
+
+/* Industry solutions: scoped layouts. Session designation: Not a Contribution. */
+.solutions-page .solutions-skip{position:absolute;top:-100px;left:24px;z-index:100;background:var(--accent);color:var(--btn-ink);padding:12px 20px;border-radius:8px}
+.solutions-page .solutions-skip:focus{top:10px}
+.solutions-page .solutions-hero{background:radial-gradient(ellipse at 90% 10%,rgba(198,161,91,.1),transparent 60%),linear-gradient(180deg,var(--bg-alt),var(--bg))}
+.solutions-page .solutions-hero-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:56px;align-items:center}
+.solutions-page .hero h1{font-size:clamp(2.4rem,4.5vw,3.6rem);line-height:1.08;letter-spacing:-.04em;margin-bottom:24px}
+.solutions-page .hero h1 span{color:var(--gold-text)}
+.solutions-page .solutions-start{border:1px solid var(--line-strong);border-top:3px solid var(--accent);border-radius:var(--radius);padding:28px;background:var(--card)}
+.solutions-page .solutions-start h2{font-size:1.5rem;margin-bottom:24px}
+.solutions-page .solutions-start > a{display:block;border-top:1px solid var(--line);padding:16px 0;color:var(--ink)}
+.solutions-page .solutions-start > a:last-child{padding-bottom:0}
+.solutions-page .solutions-start > a > span{display:block;font-size:.9rem;color:var(--ink-soft);margin-top:3px}
+.solutions-page .solutions-start > a:hover > span{color:var(--gold-text)}
+.solutions-page .solutions-industries{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.solutions-page .solutions-industries .card{padding:32px}
+.solutions-page .solutions-industries h3{font-size:1.5rem;margin-bottom:18px}
+.solutions-page .solutions-industries .card p{flex:none}
+.solutions-page .solutions-industries .solutions-boundary{font-size:.9rem;border-top:1px solid var(--line);padding-top:18px;margin:4px 0 20px}
+.solutions-page .solutions-industries .more{margin-top:auto;padding-top:8px}
+.solutions-page .solutions-boundary strong{color:var(--ink)}
+.solutions-page .solutions-steps{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.solutions-page .solutions-steps li{border-top:1px solid var(--accent);padding-top:24px}
+.solutions-page .solutions-contact{background:linear-gradient(120deg,var(--bg-alt),var(--bg))}
+.solutions-page .solutions-contact-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:56px}
+.solutions-page .solutions-brief{border-left:1px solid var(--line-strong);padding-left:32px}
+.solutions-page .solutions-brief ul{color:var(--ink-soft);padding-left:20px}
+.solutions-page .solutions-brief li{margin-bottom:8px}
+.solutions-page .solutions-brief p{font-size:.9rem;color:var(--gold-text)}
+.solutions-page main,.solutions-page section[id],.solutions-page article[id]{scroll-margin-top:88px}
+.solutions-page a:focus-visible,.solutions-page button:focus-visible{outline:2px solid var(--gold-text);outline-offset:4px}
+@media(max-width:960px){
+  .solutions-page .solutions-hero-grid{gap:28px;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+}
+@media(max-width:760px){
+  .solutions-page .hero,.solutions-page section.block{padding:44px 0}
+  .solutions-page .solutions-hero-grid,.solutions-page .solutions-industries,.solutions-page .solutions-steps,.solutions-page .solutions-contact-grid{grid-template-columns:minmax(0,1fr)}
+  .solutions-page .solutions-industries .card{padding:26px}
+  .solutions-page .solutions-contact-grid{gap:28px}
+  .solutions-page .solutions-brief{border-left:0;border-top:1px solid var(--line-strong);padding:24px 0 0}
+  .solutions-page .btn{max-width:100%;text-align:center}
+}
+@media(prefers-reduced-motion:reduce){html:has(.solutions-page){scroll-behavior:auto}}
